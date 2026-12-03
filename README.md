@@ -20,6 +20,6 @@ I like turning individual pieces into dependable systems: clear architecture, di
 - 🇧🇭 **Design Team, SSH International (Bahrain)**: design thinking and multidisciplinary work.
 - 🇮🇩 **Educator, Devscale (Indonesia)**: teaching 600+ software engineering students.
 
-<a href="https://git-wrapped.com/2026/indrazm"><img src="https://git-wrapped.com/api/github/wrapped-card?username=indrazm&theme=0" alt="@indrazm's GitHub Wrapped 2026" width="600" /></a>
+<a href="https://git-wrapped.com/2026/indrazm"><img src="https://wsrv.nl/?url=git-wrapped.com/api/github/wrapped-card%3Fusername%3Dindrazm%26theme%3D0&maxage=1d" alt="@indrazm's GitHub Wrapped 2026" width="600" /></a>
 
 [indrazm.com](https://indrazm.com) · [X](https://x.com/indrazm) · [Email](mailto:me@indrazm.com)
