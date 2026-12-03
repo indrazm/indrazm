@@ -6,6 +6,13 @@ I build [Anvia](https://anvia.dev), an open-source TypeScript stack for producti
 
 I like turning individual pieces into dependable systems: clear architecture, distributed systems, and software that can explain what it's doing in production.
 
+## Also building
+
+- [**Aven**](https://github.com/anvia-hq/aven): cloud agents that run on your own machines, with your own API keys.
+- [**Hammer**](https://github.com/anvia-hq/hammer): read-only AI pull request review for GitHub Actions, with your own model key and runners.
+- [**Fleet**](https://github.com/anvia-hq/fleet): fast, hardware-isolated microVM sandboxes for coding agents, built in Rust.
+- [**Scouter**](https://github.com/indrazm/scouter): a read-only terminal file viewer with a built-in git diff screen.
+
 ## Experience
 
 - 🇯🇵 **AI Engineering Lead, AlphaX (Japan)**: AI systems for hedge funds and individual investors.
@@ -13,6 +20,6 @@ I like turning individual pieces into dependable systems: clear architecture, di
 - 🇧🇭 **Design Team, SSH International (Bahrain)**: design thinking and multidisciplinary work.
 - 🇮🇩 **Educator, Devscale (Indonesia)**: teaching 600+ software engineering students.
 
-[![@indrazm's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=indrazm&theme=0)](https://git-wrapped.com/2026/indrazm)
+<a href="https://git-wrapped.com/2026/indrazm"><img src="https://git-wrapped.com/api/github/wrapped-card?username=indrazm&theme=0" alt="@indrazm's GitHub Wrapped 2026" width="600" /></a>
 
 [indrazm.com](https://indrazm.com) · [X](https://x.com/indrazm) · [Email](mailto:me@indrazm.com)
